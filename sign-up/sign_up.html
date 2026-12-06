@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sign Up</title>
+
+    <!-- external css -->
+    <link rel="stylesheet" href="index.css" />
+
+    <!-- internal css -->
+    <style>
+     /* element selector */
+     /* h1 {
+      color: red;
+     } */
+     /* id selector */
+     #sign-up{
+      /* background-color: blue; */
+     }
+     /* class selector */
+     .sign-up_class{
+            color: red;
+     }
+     input{
+      width: 370px;
+      height:40px;
+     }
+    </style>
+  </head>
+  <body>
+    <!-- inline styling -->
+    <h1 style="color: red" id="sign-up">Sign Up</h1>
+
+    <!-- sign up form -->
+    <form action="#" method="get">
+      <!-- first name -->
+      <label for="first-name">First Name</label><br />
+      <input
+        type="text"
+        id="first-name"
+        class="input"
+        name="firstName"
+        placeholder="First name"
+        required
+      /><br /><br />
+
+      <!-- last name -->
+      <label for="last-name">Last Name</label><br />
+      <input
+        type="text"
+        id="last-name"
+        name="lastName"
+        placeholder="Last name"
+        required
+      /><br /><br />
+
+      <!-- email -->
+      <label for="email">Email</label><br />
+      <input
+        type="email"
+        id="email"
+        name="email"
+        placeholder="you@example.com"
+        required
+      /><br /><br />
+
+      <!-- password -->
+      <label for="password">Password</label><br />
+      <input
+        type="password"
+        id="password"
+        name="password"
+        minlength="8"
+        placeholder="At least 8 characters"
+        required
+      /><br /><br />
+
+      <!-- sign up button -->
+      <button type="submit">Sign Up</button>
+    </form>
+
+    <p><a href="../index.html">Back to Home</a></p>
+  </body>
+</html>
